@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Scheme Saathi</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar dashboard-nav">
+    <a class="brand" href="index.html"><span class="brand-mark">SS</span> Scheme Saathi</a>
+    <div class="nav-user"><span id="dashUser">Entrepreneur</span><a href="profile.html" class="profile-link">Edit Profile</a><button class="logout-link" onclick="logout()">Logout</button></div>
+  </nav>
+  <main class="page-container">
+    <div class="welcome">
+      <div><span class="eyebrow">YOUR PERSONALIZED DASHBOARD</span><h1>Welcome, <span id="welcomeName">Entrepreneur</span> 👋</h1><p>Here are sample recommendations based on your profile. Member 3's AI engine can replace these with live results through Member 4's API.</p></div>
+      <a href="profile.html" class="btn btn-outline">✎ Edit Profile</a>
+    </div>
+
+    <section class="stats-grid">
+      <div class="stat-card"><span>Profile completeness</span><strong>100%</strong><div class="stat-bar"><i style="width:100%"></i></div></div>
+      <div class="stat-card"><span>Potential matches</span><strong>3</strong><small>Based on demo data</small></div>
+      <div class="stat-card"><span>Top match</span><strong>92%</strong><small>Eligibility similarity</small></div>
+      <div class="stat-card"><span>Documents to prepare</span><strong>4</strong><small>Across top matches</small></div>
+    </section>
+
+    <section class="content-grid">
+      <div>
+        <div class="section-heading compact"><span class="eyebrow">RECOMMENDED FOR YOU</span><h2>Best-fit government schemes</h2></div>
+        <div id="schemeList" class="scheme-list"></div>
+      </div>
+      <aside class="side-card">
+        <div class="side-title"><span class="eyebrow">YOUR PROFILE</span><a href="profile.html">Edit</a></div>
+        <div class="profile-summary"><div class="big-avatar" id="profileAvatar">E</div><div><strong id="summaryName">Entrepreneur</strong><small id="summaryBusiness">Business</small></div></div>
+        <div class="summary-row"><span>Location</span><strong id="summaryLocation">—</strong></div>
+        <div class="summary-row"><span>Sector</span><strong id="summarySector">—</strong></div>
+        <div class="summary-row"><span>Stage</span><strong id="summaryStage">—</strong></div>
+        <div class="summary-row"><span>Investment</span><strong id="summaryInvestment">—</strong></div>
+        <div class="ai-note"><strong>🤖 AI explanation</strong><p>Open a scheme to see the type of explanation Member 5 can provide, such as why you qualify and which documents may be missing.</p></div>
+      </aside>
+    </section>
+  </main>
+  <footer>Scheme Saathi • Frontend prototype for SIH26092</footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

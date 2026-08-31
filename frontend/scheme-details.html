@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Scheme Details | Scheme Saathi</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+
+<body>
+
+    <!-- ==================================================
+         NAVBAR
+         ================================================== -->
+
+    <nav class="navbar dashboard-nav">
+
+        <a class="brand" href="index.html">
+            <span class="brand-mark">SS</span>
+            Scheme Saathi
+        </a>
+
+        <div class="nav-user">
+
+            <a
+                href="dashboard.html"
+                class="profile-link"
+            >
+                ← Dashboard
+            </a>
+
+            <button
+                class="logout-link"
+                onclick="logout()"
+            >
+                Logout
+            </button>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- ==================================================
+         MAIN CONTENT
+         ================================================== -->
+
+    <main class="page-container">
+
+
+        <!-- ==================================================
+             SCHEME HEADER
+             ================================================== -->
+
+        <div class="detail-hero">
+
+            <div>
+
+                <span
+                    id="detailMatchPill"
+                    class="pill success"
+                >
+                    MATCH
+                </span>
+
+                <span class="recommended-label">
+                    Personalized recommendation
+                </span>
+
+
+                <h1 id="detailTitle">
+                    Loading scheme...
+                </h1>
+
+
+                <p id="detailSubtitle">
+                    Loading scheme details...
+                </p>
+
+            </div>
+
+
+            <div class="match-score">
+
+                <strong id="detailMatchScore">
+                    —
+                </strong>
+
+                <span>
+                    Match score
+                </span>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ==================================================
+             DETAIL GRID
+             ================================================== -->
+
+        <section class="detail-grid">
+
+
+            <!-- ==================================================
+                 LEFT SIDE
+                 ================================================== -->
+
+            <div class="detail-main">
+
+
+                <!-- ==================================================
+                     WHY THIS SCHEME MATCHES YOU
+                     ================================================== -->
+
+                <div class="detail-card">
+
+                    <h2>
+                        Why this scheme matches you
+                    </h2>
+
+
+                    <div
+                        id="reasonList"
+                        class="reason-list"
+                    >
+
+                        <div>
+                            <span>
+                                Loading eligibility explanation...
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- ==================================================
+                     FINANCIAL SUPPORT
+                     ================================================== -->
+
+                <div class="detail-card">
+
+                    <h2>
+                        Financial support
+                    </h2>
+
+
+                    <div class="support-box">
+
+                        <strong id="supportAmount">
+                            Loading support information...
+                        </strong>
+
+
+                        <p>
+                            Loading scheme support details...
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- ==================================================
+                     REQUIRED DOCUMENTS
+                     ================================================== -->
+
+                <div class="detail-card">
+
+                    <h2>
+                        Required documents
+                    </h2>
+
+
+                    <ul
+                        id="documentList"
+                        class="document-list"
+                    >
+
+                        <li>
+                            Loading documents...
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+
+                <!-- ==================================================
+                     ELIGIBILITY OVERVIEW
+                     ================================================== -->
+
+                <div class="detail-card">
+
+                    <h2>
+                        Eligibility overview
+                    </h2>
+
+
+                    <div class="eligibility-table">
+
+
+                        <div>
+
+                            <span>
+                                Age
+                            </span>
+
+                            <strong id="detailAge">
+                                —
+                            </strong>
+
+                        </div>
+
+
+
+                        <div>
+
+                            <span>
+                                Business type
+                            </span>
+
+                            <strong id="detailBusinessType">
+                                —
+                            </strong>
+
+                        </div>
+
+
+
+                        <div>
+
+                            <span>
+                                Location
+                            </span>
+
+                            <strong id="detailLocation">
+                                —
+                            </strong>
+
+                        </div>
+
+
+
+                        <div>
+
+                            <span>
+                                Category
+                            </span>
+
+                            <strong id="detailCategory">
+                                —
+                            </strong>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- ==================================================
+                     MEMBER 5 AI EXPLANATION
+                     ================================================== -->
+
+                <div class="detail-card">
+
+                    <h2>
+                        🤖 AI Explanation
+                    </h2>
+
+
+                    <div id="aiExplanation">
+
+                        <p>
+                            Loading AI explanation...
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- ==================================================
+                 RIGHT SIDE - APPLICATION
+                 ================================================== -->
+
+            <aside class="apply-card">
+
+                <span class="eyebrow">
+                    NEXT STEP
+                </span>
+
+
+                <h2>
+                    Ready to apply?
+                </h2>
+
+
+                <p>
+                    You can apply through the official
+                    government portal for this scheme.
+                </p>
+
+
+                <button
+                    id="applicationButton"
+                    class="btn btn-primary btn-full"
+                    type="button"
+                >
+                    Go to Application →
+                </button>
+
+
+                <a
+                    href="dashboard.html"
+                    class="btn btn-light btn-full"
+                >
+                    Back to Dashboard
+                </a>
+
+
+                <small>
+                    Always verify scheme details and
+                    eligibility on the official government
+                    portal before applying.
+                </small>
+
+            </aside>
+
+
+        </section>
+
+    </main>
+
+
+
+    <!-- ==================================================
+         FOOTER
+         ================================================== -->
+
+    <footer>
+        Scheme Saathi • SIH26092
+    </footer>
+
+
+
+    <!-- ==================================================
+         JAVASCRIPT
+         ================================================== -->
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>

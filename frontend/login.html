@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Scheme Saathi</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+  <nav class="navbar">
+    <a class="brand" href="index.html"><span class="brand-mark">SS</span> Scheme Saathi</a>
+    <a href="register.html" class="btn btn-primary">Create Account</a>
+  </nav>
+  <main class="auth-wrap">
+    <div class="auth-card">
+      <div class="auth-icon">SS</div>
+      <span class="eyebrow">WELCOME BACK</span>
+      <h1>Login to your account</h1>
+      <p class="muted">Continue to your personalized scheme dashboard.</p>
+      <form id="loginForm">
+        <label>Email address<input id="loginEmail" type="email" placeholder="you@example.com" required></label>
+        <label>Password<div class="password-wrap"><input id="loginPassword" type="password" placeholder="Enter your password" required><button type="button" class="toggle-password" data-target="loginPassword">Show</button></div></label>
+        <div class="form-row between"><label class="checkbox"><input type="checkbox"> Remember me</label><a href="#" onclick="alert('Demo only: password recovery can be connected later.'); return false;">Forgot password?</a></div>
+        <button class="btn btn-primary btn-full" type="submit">Login</button>
+      </form>
+      <div class="divider"><span>or</span></div>
+      <p class="center">New to Scheme Saathi? <a href="register.html">Create an account</a></p>
+    </div>
+  </main>
+  <footer>Demo frontend • Backend authentication can be connected by Member 4</footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

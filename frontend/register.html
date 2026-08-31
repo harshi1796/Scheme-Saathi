@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Scheme Saathi</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+  <nav class="navbar">
+    <a class="brand" href="index.html"><span class="brand-mark">SS</span> Scheme Saathi</a>
+    <a href="login.html" class="btn btn-outline">Already have an account?</a>
+  </nav>
+  <main class="auth-wrap">
+    <div class="auth-card wide">
+      <div class="auth-icon">+</div>
+      <span class="eyebrow">GET STARTED</span>
+      <h1>Create your entrepreneur account</h1>
+      <p class="muted">It takes less than a minute. You can complete your business profile next.</p>
+      <form id="registerForm">
+        <div class="form-grid">
+          <label>Full name<input id="regName" type="text" placeholder="Enter your full name" required></label>
+          <label>Mobile number<input id="regMobile" type="tel" pattern="[0-9]{10}" placeholder="10-digit mobile number" required></label>
+          <label>Email address<input id="regEmail" type="email" placeholder="you@example.com" required></label>
+          <label>State
+            <select id="regState" required>
+              <option value="">Select state</option><option>Andhra Pradesh</option><option>Telangana</option><option>Karnataka</option><option>Tamil Nadu</option><option>Kerala</option><option>Maharashtra</option><option>Other</option>
+            </select>
+          </label>
+          <label>Password<div class="password-wrap"><input id="regPassword" type="password" minlength="6" placeholder="Minimum 6 characters" required><button type="button" class="toggle-password" data-target="regPassword">Show</button></div></label>
+          <label>Confirm password<div class="password-wrap"><input id="regConfirm" type="password" minlength="6" placeholder="Re-enter password" required><button type="button" class="toggle-password" data-target="regConfirm">Show</button></div></label>
+        </div>
+        <label class="checkbox terms"><input id="terms" type="checkbox" required> I agree to provide accurate information for scheme matching.</label>
+        <button class="btn btn-primary btn-full" type="submit">Create Account & Continue →</button>
+      </form>
+    </div>
+  </main>
+  <footer>Demo frontend • Registration data is stored locally only for this prototype</footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
